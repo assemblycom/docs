@@ -1,0 +1,135 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Mintlify Starter Kit",
+  "colors": {
+    "primary": "#16A34A",
+    "light": "#07C983",
+    "dark": "#15803D"
+  },
+  "favicon": "/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guides",
+        "groups": [
+          {
+            "group": "Getting started",
+            "pages": [
+              "getting-started/welcome",
+              "getting-started/build-your-first-app",
+              "getting-started/try-the-client-experience",
+              "getting-started/customization-and-custom-domains",
+              "getting-started/adding-your-first-client"
+            ]
+          },
+          {
+            "group": "Core concepts",
+            "pages": [
+              "core-concepts/the-assembly-dashboard",
+              "core-concepts/your-portal",
+              "core-concepts/clients-and-companies",
+              "core-concepts/internal-users",
+              "core-concepts/notifications",
+              "core-concepts/apps"
+            ]
+          },
+          {
+            "group": "Building new apps",
+            "pages": [
+              "building-new-apps/introduction",
+              "building-new-apps/app-templates",
+              "building-new-apps/writing-initial-prompts",
+              "building-new-apps/iterating-on-apps",
+              "building-new-apps/launching-apps",
+              "building-new-apps/controlling-app-visibility"
+            ]
+          },
+          {
+            "group": "Existing apps and embeds",
+            "pages": [
+              "existing-apps-and-embeds/introduction",
+              "existing-apps-and-embeds/embeds",
+              "existing-apps-and-embeds/home-app",
+              "existing-apps-and-embeds/messages-app",
+              "existing-apps-and-embeds/payments-app",
+              "existing-apps-and-embeds/other-apps-and-embeds"
+            ]
+          },
+          {
+            "group": "Rolling out to clients",
+            "pages": [
+              "rolling-out-to-clients/introduction",
+              "rolling-out-to-clients/inviting-clients",
+              "rolling-out-to-clients/the-clients-first-session",
+              "rolling-out-to-clients/driving-adoption"
+            ]
+          },
+          {
+            "group": "Help and updates",
+            "pages": [
+              "help-and-updates/getting-help",
+              "help-and-updates/slack-community"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API reference",
+        "groups": [
+          {
+            "group": "API documentation",
+            "pages": [
+              "api-reference/introduction"
+            ]
+          },
+          {
+            "group": "Endpoint examples",
+            "pages": [
+              "api-reference/endpoint/get",
+              "api-reference/endpoint/create",
+              "api-reference/endpoint/delete",
+              "api-reference/endpoint/webhook"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/logo/light.svg",
+    "dark": "/logo/dark.svg"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Support",
+        "href": "mailto:hi@mintlify.com"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Dashboard",
+      "href": "https://dashboard.mintlify.com"
+    }
+  },
+  "contextual": {
+    "options": [
+     "copy",
+     "view",
+     "chatgpt",
+     "claude",
+     "perplexity",
+     "mcp",
+     "cursor",
+     "vscode"
+   ]
+  },
+  "footer": {
+    "socials": {
+      "x": "https://x.com/mintlify",
+      "github": "https://github.com/mintlify",
+      "linkedin": "https://linkedin.com/company/mintlify"
+    }
+  }
+}

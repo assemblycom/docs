@@ -1,0 +1,87 @@
+---
+title: "Payments app"
+---
+
+The Payments app is Assembly Studio's full billing system. It runs on Stripe under the hood, but the configuration, the client experience, and the reporting all live inside Assembly Studio.
+
+If you're billing clients today through Stripe direct, Stripe-based form tools, or invoicing software like FreshBooks, Payments is usually a straight replacement that also consolidates the client-facing side.
+
+## What it includes
+
+<CardGroup cols={2}>
+  <Card title="Invoicing" icon="file-invoice-dollar">
+    One-off and recurring invoices, scoped to a client or a company.
+  </Card>
+
+  <Card title="Subscriptions" icon="rotate">
+    Recurring plans your clients sign up for.
+  </Card>
+
+  <Card title="Payment links" icon="link">
+    Standalone URLs you can drop into emails or messages for a single payment.
+  </Card>
+
+  <Card title="Store" icon="store">
+    A productized catalog clients can browse and purchase from inside the Portal.
+  </Card>
+</CardGroup>
+
+## Client billing experience
+
+Once Payments is set up, clients see a Billing area in their Portal where they can:
+
+- View and pay outstanding invoices
+- See their subscription status and update payment methods
+- Browse and purchase from your store
+- Download receipts and invoice PDFs
+
+<Card title="Client billing experience" icon="receipt" href="https://assembly.com/guide/client-billing-experience">
+  Full walkthrough in the Assembly Studio guide
+</Card>
+
+## Setting it up
+
+Setup is two parts: connecting Stripe, then configuring the specific features you'll use.
+
+<Card title="Payments app setup" icon="credit-card" href="https://assembly.com/guide/assembly-payments-app">
+  Full setup in the Assembly Studio guide
+</Card>
+
+The Assembly Studio guide also has dedicated pages for each feature:
+
+<CardGroup cols={2}>
+  <Card title="Invoicing" href="https://assembly.com/guide/invoicing">
+    One-off and recurring invoice setup
+  </Card>
+
+  <Card title="Subscriptions" href="https://assembly.com/guide/subscriptions">
+    Recurring plan configuration
+  </Card>
+
+  <Card title="Payment Links" href="https://assembly.com/guide/payment-links">
+    Standalone payment URLs
+  </Card>
+
+  <Card title="Store" href="https://assembly.com/guide/store">
+    Productized services catalog
+  </Card>
+</CardGroup>
+
+## Working alongside custom-built apps
+
+The line between Payments and a custom build is worth being explicit about.
+
+<Tabs>
+  <Tab title="Use Payments">
+    For anything involving money: invoicing, subscriptions, processing payments, billing reconciliation. Never rebuild payment processing in a custom app — Payments is the right tool and it's already secure.
+  </Tab>
+  <Tab title="Use a custom app on top of Payments">
+    For workflow that surrounds the billing — a proposal-to-invoice flow, a custom approval process before invoicing, a dashboard of billing milestones tied to project status, a generated quote that hands off to Payments for collection.
+
+    Custom-built apps can read from and write to your Payments data, so you can build adjacent workflows without recreating the billing primitives.
+  </Tab>
+</Tabs>
+
+<Warning>
+  Don't ask the app builder to build a payment processor. If your prompt is "let clients pay invoices through a custom form," the app builder will redirect you to Payments. Payment processing is sensitive, regulated, and already handled — the time you'd spend rebuilding it isn't worth it.
+</Warning>

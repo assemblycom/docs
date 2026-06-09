@@ -1,0 +1,73 @@
+---
+title: "Embeds"
+---
+
+Embeds let you surface an external tool inside your Assembly Studio workspace. The tool keeps running on its own platform — Calendly, Notion, Airtable, Loom, Google Drive — but it shows up as part of your team's Dashboard and your clients' Portal experience.
+
+## What you can embed
+
+Assembly Studio supports embeds for most of the tools service firms commonly use. The full list is in the Assembly Studio guide, but the most common ones are:
+
+| Tool | What it's good for |
+| --- | --- |
+| Calendly | Letting clients book time with your team |
+| Notion | Shared knowledge bases, runbooks, project pages |
+| Airtable | Structured data that lives in Airtable |
+| Loom | Recorded video walkthroughs for clients |
+| Google Drive / Docs / Sheets | Document collaboration |
+| Typeform / Jotform | Standalone forms you've already built |
+
+<Card title="The full embed catalog" icon="list" href="https://assembly.com/guide/other-embeds">
+  Every supported embed in the Assembly Studio guide
+</Card>
+
+## How embeds work
+
+An embed renders the third-party tool's URL inside an Assembly Studio app surface. Your team sees it in the Dashboard, your clients see it in the Portal. Authentication, data, and state live on the third-party platform — Assembly Studio is just the frame.
+
+Some embeds are read-only (a Loom video, a Google Doc you've shared). Others are interactive (a Calendly booking flow, a Typeform). The interactivity depends on what the third-party tool supports inside an embed.
+
+## Setting one up
+
+The flow is roughly the same for every embed:
+
+<Steps>
+  <Step title="Install the embed app">
+    Click **Add App** in the sidebar, switch to the **Explore** tab, find the embed, and install it.
+  </Step>
+  <Step title="Connect or configure">
+    Most embeds need a URL or an account connection. Paste the link or sign in to the third-party service.
+  </Step>
+  <Step title="Set visibility">
+    Decide which internal users and which clients see the embed. Same model as custom-built apps.
+  </Step>
+</Steps>
+
+Each embed has a guide page with its specific setup. Search the Assembly Studio guide for the tool name.
+
+## Embeds vs custom-built apps
+
+The two solve different problems.
+
+<Tabs>
+  <Tab title="Embed">
+    The external tool is the source of truth. Assembly Studio is the wrapper.
+
+    Choose when: you already use the tool, it works well, and you want clients to access it from the Portal.
+
+    Trade-off: no CRM integration, no Assembly Studio notifications, no Assembly Studio auth. The tool's auth model applies inside the embed.
+  </Tab>
+  <Tab title="Custom-built app">
+    Assembly Studio is the source of truth. The app is yours.
+
+    Choose when: the workflow is specific to your firm, or no off-the-shelf tool fits, or you want the deeper integration (CRM context, scoping, notifications).
+
+    Trade-off: you build and maintain it. Worth it when the workflow is core to your business.
+  </Tab>
+</Tabs>
+
+## When you might use both
+
+Common: an embedded Calendly for booking \+ a custom-built app that tracks what happens after the booking. The booking lives in Calendly; the post-booking workflow lives in your custom app, scoped to the client.
+
+Custom-built apps can call external APIs, so an app that integrates with a tool (rather than embedding it) is a third option when the surface needs more than what an iframe allows.

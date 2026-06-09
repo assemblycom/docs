@@ -1,0 +1,55 @@
+---
+title: "Clients and companies"
+---
+
+Clients and companies are the two primitives that Assembly Studio's CRM is built on. Almost every app you build will be scoped to one or the other. Knowing the difference saves you a lot of clarification during the build.
+
+## Clients
+
+A client is a person your firm serves. They have a name, an email, and an account they can sign into. When you assign work or send something to a client, only that client sees it in their Portal.
+
+## Companies
+
+Companies group clients together. If two or three people from the same customer organization are your clients, you can put them under a single company. Then you can scope work to the company instead of to individuals, and everyone in the company sees the same data.
+
+Companies are optional. Workspaces can run client-only if every client is an individual.
+
+## Client-level vs company-level apps
+
+This is the most important decision the app builder asks about when you build a client-facing app. The same app concept can work either way:
+
+<Tabs>
+  <Tab title="Client-level">
+    Each client has their own instance. John's app data is John's; Jane's app data is Jane's. They don't see each other's.
+
+    Best for: personal trackers, individual goals, one-to-one engagements.
+  </Tab>
+  <Tab title="Company-level">
+    All clients in a company share the same app instance. John and Jane at Rocket Rides see the same project board, the same documents, the same threads.
+
+    Best for: B2B work where multiple stakeholders collaborate on the customer side.
+  </Tab>
+  <Tab title="Both">
+    The app handles either scoping, decided per record. Useful when you have a mix — some clients are companies with shared work, others are solo.
+  </Tab>
+</Tabs>
+
+When you don't say, Assembly Studio picks the default for your workspace: companies if you have them enabled, clients if you don't. You can always override during the planning step.
+
+## Custom fields
+
+Both clients and companies can have custom fields — your own data attached to the standard record. Your apps can read these fields and use them as context.
+
+For example: a `Tier` custom field on companies could drive an app that prioritizes enterprise clients in a queue. A `Onboarded At` field on clients could power a check-in app that fires N days after the date.
+
+<Card title="Custom fields setup" icon="list" href="https://assembly.com/guide/custom-fields">
+  In the Assembly Studio guide
+</Card>
+
+## Internal notes
+
+Internal notes live on a client or company and are visible only to your team. Your apps can use them as a place to drop notes that the AI generates, or pull from them as context. Clients never see internal notes.
+
+<Card title="Internal notes" icon="note-sticky" href="https://assembly.com/guide/internal-notes">
+  In the Assembly Studio guide
+</Card>
